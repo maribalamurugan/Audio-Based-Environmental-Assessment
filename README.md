@@ -115,8 +115,8 @@ The calculated dBFS values are relative digital audio levels, not calibrated sou
 
 ## Author
 
-Add your name, department, and institution here.
+MARI BALAMURUGAN A, DEPT OF ECE, KGISL INSTITUTE OF TECHNOLOGY COIMBATORE.
 
 ## License
 
-This project is intended for educational and demonstration purposes. Add an appropriate open-source license if you wish to permit reuse and redistribution.
+This project is intended for educational and demonstration purposes. 
